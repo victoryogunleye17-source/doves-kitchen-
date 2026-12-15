@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Black Ops One", system-ui;
+    background-color:#F4EBDD;
+    color:#2B1D16 ;
+}
+header{
+    background: linear-gradient(to right, #B5381F, #E08A1E);
+    color:#2B1D16;
+    padding: 40px 20px ;
+    text-align: center;
+}
+header h1{
+    margin:0;
+    font-size: 2.5rem;
+}
+header p{
+    margin-top:10px ;
+    font-size: 1.2rem;
+}
+.menu{
+    padding: 40px 20px;
+    text-align: center;
+}
+.menu h2{
+    color:#8A9A5B;
+    margin-bottom: 30px;
+}
+.menu-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:30px;
+    max-width: 1200px;
+    margin:0 auto;
+}
+.menu-item{
+    background-color:#ffffff;
+    border-radius:12px;
+    box-shadow: 0 4px 10px rgrgba(0,0,0,0.08);
+    overflow: hidden ;
+    padding-bottom: 20px;
+}
+.menu-item img{
+    width: 100%;
+    height: 200px;
+    object-fit:cover ;
+}
+.menu-item h3{
+    margin:15px 0 5px;
+    font-size: 1.4rem;
+    color:#8A9A5B;
+} 
+.menu-item p{
+    font-size: 1rem;
+    color:#B5381F;
+    margin:5px 10px;
+}
+.menu-item span{
+     display: block;
+     margin: 10px 0;
+     font-weight: bold;
+     font-size: 1.2rem;
+     color:#2B1D16;
+}
+.order-btn{
+    display: inline-block;
+    margin-top: 10px;
+    padding:10px 20px;
+    background-color:#8A9A5B;
+    color:#ffffff;
+    text-decoration: none;
+    border-radius:8px;
+}
+.contact{
+    margin-top:60px;
+    padding: 50px 20px;
+    background-color:#2B1D16;
+    text-align: center;
+}
+.contact p{
+    margin-bottom:10px;
+}
+
+.contact p{
+    margin-bottom: 30px;
+    color:#8A9A5B;
+}
+.contact h2{
+    margin-bottom: 30px;
+    color:#8A9A5B;
+}
+
+.contact a{
+    margin-bottom:20px;
+    padding:12px;
+    background-color:#F4EBDD;
+    color:#2B1D16;
+    font-size: 1 rem;
+    font-weight: bold;
+    border:none;
+    border-radius:10px;
+    text-decoration: none;
+}
+footer{
+    margin-top: 350px ;
+}
+footer p{
+    text-align: center;
+}
+main{
+    margin-top:80px;
+}
